@@ -17,6 +17,7 @@
 set -e
 
 HOST_CLANG=
+FULL_LLVM=1
 LLVM_ARGS=""
 MINGW_ARGS=""
 CFGUARD_ARGS="--enable-cfguard"

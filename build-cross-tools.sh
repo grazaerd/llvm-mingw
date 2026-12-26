@@ -16,6 +16,8 @@
 
 set -e
 
+FULL_LLVM=1
+
 while [ $# -gt 0 ]; do
     case "$1" in
     --with-python)
